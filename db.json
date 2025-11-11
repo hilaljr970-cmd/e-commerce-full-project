@@ -1,0 +1,84 @@
+{
+  "cart": [],
+  "orders": [
+    {
+      "id": "103f",
+      "userId": "c0ca",
+      "userInfo": {
+        "firstName": "hilal",
+        "lastName": "pc",
+        "email": "ASDA@GMAIL.COM",
+        "street": "kozhikode in kundayithode",
+        "city": "kozhikode",
+        "state": "Kerala",
+        "pincode": "673028",
+        "country": "India",
+        "phone": "09072599297",
+        "name": "hilal pc",
+        "address": "kozhikode in kundayithode, kozhikode, Kerala, 673028, India"
+      },
+      "items": [
+        {
+          "productId": "aaaaa",
+          "name": "Women Round Neck Cotton Top",
+          "price": 100,
+          "quantity": 1,
+          "size": "M",
+          "image": "/src/assets/frontend_assets/p_img1.png"
+        }
+      ],
+      "total": 100,
+      "method": "cod",
+      "status": "Processing",
+      "createdAt": "2025-11-11T09:15:04.827Z"
+    },
+    {
+      "id": "f67d",
+      "userId": "c0ca",
+      "userInfo": {
+        "firstName": "hilal",
+        "lastName": "pc",
+        "email": "ASDA@GMAIL.COM",
+        "street": "kozhikode in kundayithode",
+        "city": "kozhikode",
+        "state": "Kerala",
+        "pincode": "673028",
+        "country": "India",
+        "phone": "09072599297",
+        "name": "hilal pc",
+        "address": "kozhikode in kundayithode, kozhikode, Kerala, 673028, India"
+      },
+      "items": [
+        {
+          "productId": "aaaaa",
+          "name": "Women Round Neck Cotton Top",
+          "price": 100,
+          "quantity": 1,
+          "size": "M",
+          "image": "/src/assets/frontend_assets/p_img1.png"
+        }
+      ],
+      "total": 100,
+      "method": "cod",
+      "status": "Processing",
+      "createdAt": "2025-11-11T09:21:39.889Z"
+    }
+  ],
+  "products": [],
+  "users": [
+    {
+      "id": "c0ca",
+      "name": "hilal pc",
+      "email": "ASDA@GMAIL.COM",
+      "password": "9895998390",
+      "address": "kozhikode in kundayithode"
+    },
+    {
+      "id": "926f",
+      "name": "hey",
+      "email": "hey@gmail.com",
+      "password": "9895998390",
+      "address": "clct"
+    }
+  ]
+}
